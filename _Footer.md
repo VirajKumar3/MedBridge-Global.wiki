@@ -1,21 +1,34 @@
 ---
-### 🌍 MedBridge Global
+
+<div align="center">
+
+# 🌍 MedBridge Global
+
+### **Healthcare Without Borders**
 
 **AI-Powered International Healthcare & Medical Value Travel Platform**
 
-[🏠 Home](Home) · [🤖 AI Architecture](AI-Architecture) · [🏥 Hospital Matching](Hospital-Matching) · [🧭 Patient Journey](MVT-Patient-Journey) · [🔐 Security & Privacy](Security-Privacy)
+> *Right Treatment. Right Hospital. Right Price. One Journey.*
 
-> **Right Treatment. Right Hospital. Right Price. One Journey.**
+[Home](Home) · [Solution](Solution) · [Architecture](System-Architecture) · [AI Architecture](AI-Architecture) · [Security & Privacy](Security-Privacy)
 
-MedBridge Global connects international patients with healthcare providers and medical travel services in India through an intelligent, transparent and patient-focused platform.
+<br>
 
-[📚 Documentation](Home) · [🏗️ Architecture](System-Architecture) · [🔮 Future Scope](Future-Scope)
+**Connecting Patients · Hospitals · Doctors · Facilitators**
+
+<br>
 
 ---
 
-*⚕️ MedBridge Global is a healthcare coordination and decision-support platform. AI-generated information does not replace qualified professional medical advice.*
+⚕️ **Medical Safety Notice**
+
+*MedBridge Global is a healthcare coordination and decision-support platform.  
+AI-generated information does not replace qualified medical advice or professional clinical judgment.*
+
+<br>
 
 **Capstone Project · MedBridge Global**
 
-*Healthcare Without Borders.*
----
+*Designed to simplify the international healthcare journey.*
+
+</div>
